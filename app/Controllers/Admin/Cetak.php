@@ -30,50 +30,57 @@ class Cetak extends BaseController
       'margin_top' => 5,
       'margin_bottom' => 5,
     ]);
-    $letter = '<table style="margin-bottom: 5px;width: 100%;">
-       <tr>
-         <th style="width: 50%;">NAMA WAJIB-IPEDA : ' . $dataPemilik['nama_pemilik'] . '</th>
-         <th style="width: 20%;">NO: ' . $dataPemilik['no_buku_c'] . '</th>
-         <th style="width: 30%;">TEMPAT TINGGAL : ' . $dataPemilik['alamat'] . '</th>
-       </tr>
-       <tr>
-         <th style="padding-left: 120px;">Bin Sakiya</th>
-       </tr>
-     </table>
-     <table style="width:100%;border:1px solid black;border-collapse: collapse;" class="table-bordered">
-       <thead>
-         <tr>
-           <th colspan="7" class="text-center" style="width:50%;border:1px solid black;border-collapse: collapse;">SAWAH</th>
-           <th colspan="7" class="text-center" style="width:50%;border:1px solid black;border-collapse: collapse;">TANAH KERING</th>
-         </tr>
-         <tr>
-           <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Nomer<br>Persil<br>dan<br>huruf<br>bagian<br>persil</th>
-           <th text-rotate="90" class="text-center" style="border:1px solid black;border-collapse: collapse;" rowspan="3">Kelas desa</th>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="4" class="text-center">Menurut daftar<br>perinci</th>
-           <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Sebab dan<br>Tanggal<br>perubahan</th>
-           <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Nomer<br>Persil<br>dan<br>huruf<br>bagian<br>persil</th>
-           <th text-rotate="90" class="text-center" style="border:1px solid black;border-collapse: collapse;" rowspan="3">Kelas desa</th>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="4" class="text-center">Menurut daftar<br>perinci</th>
-           <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Sebab dan<br>Tanggal<br>perubahan</th>
-         </tr>
-         <tr>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Luas<br>milik</th>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Ipeda</th>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Luas<br>milik</th>
-           <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Ipeda</th>
-         </tr>
-         <tr>
-           <th style="border:1px solid black;border-collapse: collapse;" class="text-center">ha</th>
-           <th style="border:1px solid black;border-collapse: collapse;" class="text-center">da</th>
-           <th style="border:1px solid black;border-collapse: collapse;" class="text-center">R.</th>
-           <th style="border:1px solid black;border-collapse: collapse;" class="text-center">S.</th>
-           <th style="border:1px solid black;border-collapse: collapse;"class="text-center">ha</th>
-           <th style="border:1px solid black;border-collapse: collapse;"class="text-center">da</th>
-           <th style="border:1px solid black;border-collapse: collapse;"class="text-center">R.</th>
-           <th style="border:1px solid black;border-collapse: collapse;"class="text-center">S.</th>
-         </tr>
-       </thead>
-       <tbody>';
+    $letter = '
+    <!DOCTYPE html>
+        <html>
+        <head>
+        </head>
+        <body>
+            
+            <table style="margin-bottom: 5px;width: 100%;">
+              <tr>
+                <th style="width: 50%;">NAMA WAJIB-IPEDA : ' . $dataPemilik['nama_pemilik'] . '</th>
+                <th style="width: 20%;">NO: ' . $dataPemilik['no_buku_c'] . '</th>
+                <th style="width: 30%;">TEMPAT TINGGAL : ' . $dataPemilik['alamat'] . '</th>
+              </tr>
+              <tr>
+                <th style="padding-left: 120px;">Bin Sakiya</th>
+              </tr>
+            </table>
+            <table style="width:100%;border:1px solid black;border-collapse: collapse;" class="table-bordered">
+              <thead>
+                <tr>
+                  <th colspan="7" class="text-center" style="width:50%;border:1px solid black;border-collapse: collapse;">SAWAH</th>
+                  <th colspan="7" class="text-center" style="width:50%;border:1px solid black;border-collapse: collapse;">TANAH KERING</th>
+                </tr>
+                <tr>
+                  <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Nomer<br>Persil<br>dan<br>huruf<br>bagian<br>persil</th>
+                  <th text-rotate="90" class="text-center" style="border:1px solid black;border-collapse: collapse;" rowspan="3">Kelas desa</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="4" class="text-center">Menurut daftar<br>perinci</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Sebab dan<br>Tanggal<br>perubahan</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Nomer<br>Persil<br>dan<br>huruf<br>bagian<br>persil</th>
+                  <th text-rotate="90" class="text-center" style="border:1px solid black;border-collapse: collapse;" rowspan="3">Kelas desa</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="4" class="text-center">Menurut daftar<br>perinci</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" rowspan="3" class="text-center">Sebab dan<br>Tanggal<br>perubahan</th>
+                </tr>
+                <tr>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Luas<br>milik</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Ipeda</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Luas<br>milik</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" colspan="2" class="text-center">Ipeda</th>
+                </tr>
+                <tr>
+                  <th style="border:1px solid black;border-collapse: collapse;" class="text-center">ha</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" class="text-center">da</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" class="text-center">R.</th>
+                  <th style="border:1px solid black;border-collapse: collapse;" class="text-center">S.</th>
+                  <th style="border:1px solid black;border-collapse: collapse;"class="text-center">ha</th>
+                  <th style="border:1px solid black;border-collapse: collapse;"class="text-center">da</th>
+                  <th style="border:1px solid black;border-collapse: collapse;"class="text-center">R.</th>
+                  <th style="border:1px solid black;border-collapse: collapse;"class="text-center">S.</th>
+                </tr>
+              </thead>
+              <tbody>';
     foreach ($pemilik as $val) {
       $letter .=
         '<tr>';
@@ -86,47 +93,89 @@ class Cetak extends BaseController
         $val['jenis_nop'] == 'DVI'
       ) {
         $letter .= '
-                              
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
-                                 <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                      
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
+                                        <td style="border:1px solid black;border-collapse: collapse;"></td>
 
-                                 <td style="border:1px solid black;border-collapse: collapse;">' . $val['nomer_persil'] . '</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">' . $val['jenis_nop'] . '</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">' . $val['luas_tanah_nop'] . '</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                                 <td style="border:1px solid black;border-collapse: collapse;">'  . date('j/n/y', strtotime($val['diperoleh'])) . ' ' . $val['ket_mutasi'] . ' ' . $val['asal'] . '</td>
-                             </tr>';
+                                        <td style="border:1px solid black;border-collapse: collapse; padding:5px 0;">' . $val['nomer_persil'] . '</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">' . $val['jenis_nop'] . '</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">' . $val['luas_tanah_nop'] . '</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                                        <td style="border:1px solid black;border-collapse: collapse;">'  . date('j/n/y', strtotime($val['diperoleh'])) . ' ' . $val['ket_mutasi'] . ' ' . $val['asal'] . '</td>
+                                    </tr>
+                                    ';
       } else {
         $letter .= '
-                <td style="border:1px solid black;border-collapse: collapse;">' . $val['nomer_persil'] . '</td>
-                <td style="border:1px solid black;border-collapse: collapse;">' . $val['jenis_nop'] . '</td>
-                <td style="border:1px solid black;border-collapse: collapse;">' . $val['luas_tanah_nop'] . '</td>
-                <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                <td style="border:1px solid black;border-collapse: collapse;">-</td>
-                <td style="border:1px solid black;border-collapse: collapse;">' . date('j/n/y', strtotime($val['diperoleh'])) . ' ' . $val['ket_mutasi'] . ' ' . $val['asal'] . '</td>
+                        <td style="border:1px solid black;border-collapse: collapse; padding:5px 0;">' . $val['nomer_persil'] . '</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">' . $val['jenis_nop'] . '</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">' . $val['luas_tanah_nop'] . '</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">-</td>
+                        <td style="border:1px solid black;border-collapse: collapse;">' . date('j/n/y', strtotime($val['diperoleh'])) . ' ' . $val['ket_mutasi'] . ' ' . $val['asal'] . '</td>
 
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-                    <td style="border:1px solid black;border-collapse: collapse;"></td>
-       
-                   
-                </tr>';
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                            <td style="border:1px solid black;border-collapse: collapse;"></td>
+                        </tr>
+                        ';
       }
     }
-    $letter .= '</tbody>
-     </table>';
+    $countData = $this->tanah->detailPemilik($nop, $nama)->countAll();
+    if ($countData <= 6) {
+      $countReapet = 16;
+    } elseif ($countData >= 7 && $countData <= 10) {
+      $countReapet = 10;
+    } elseif ($countData >= 10) {
+      $countReapet = 6;
+    }
+    for ($a = 1; $a < $countReapet; $a++) {
+      $letter .=
+        ' 
+            <tr>
+              <td style="border:1px solid black;border-collapse: collapse; padding:5px 0;">&nbsp;</td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse;  "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+              <td style="border:1px solid black;border-collapse: collapse; "></td>
+            </tr>
+            ';
+    }
+
+    $letter .= '
+        </tbody>
+            </table>
+
+            <table width="100%" align="right" style="margin-top: 30%;">
+            <tr>
+              <td width="430"><br><br><br><br><br><br></td>
+              <td class="text" align="center">Kebumen, ' . date('j F Y') . '<br>Kepala Desa Ampih<br><br><br><br><br><br>.................</td>
+            </tr>
+              </table>
+        </body>
+        </html>
+        ';
+
     $mpdf->WriteHTML($letter);
     return redirect()->to($mpdf->Output('data-letter-c.pdf', 'I'));
   }

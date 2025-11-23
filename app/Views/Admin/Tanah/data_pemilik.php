@@ -1,4 +1,4 @@
-<?= $this->extend('pages/templet') ?>
+p<?= $this->extend('pages/templet') ?>
 <?= $this->section('content') ?>
 
 <div class="section-header">

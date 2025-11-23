@@ -27,37 +27,41 @@
 
           <div class="input-field">
             <i class="fas fa-lock"></i>
-            <input name="password" type="password" placeholder="Password" />
+            <input name="password" type="password" id="password" placeholder="Password" />
           </div>
 
-          <?php if ($config->allowRemembering) : ?>
-            <div class="form-check">
+          <div class="form-check">
+            <label class="form-check-label" id="show__password">
+              <i class="fas fa-eye"></i> Show Password
+            </label>
+            <?php if ($config->allowRemembering) : ?>
               <label class="form-check-label">
                 <input type="checkbox" name="remember" class="form-check-input" <?php if (old('remember')) : ?> checked <?php endif ?>>
                 <?= lang('Auth.rememberMe') ?>
               </label>
-            </div>
-          <?php endif; ?>
+            <?php endif; ?>
+          </div>
 
           <input type="submit" value="Login" class="btn solid" />
+
+        	<?php if ($config->allowRegistration) : ?>
+						<p><a style="text-decoration:none;" href="<?= route_to('register') ?>" class="text-decoration-none"><?= lang('Auth.needAnAccount') ?></a></p>
+					<?php endif; ?>
+					<?php if ($config->activeResetter) : ?>
+						<p><a style="text-decoration:none;" href="<?= route_to('forgot') ?>"><?= lang('Auth.forgotYourPassword') ?></a></p>
+					<?php endif; ?>
+
         </form>
       </div>
     </div>
 
     <div class="panels-container">
       <div class="panel left-panel">
-        <img src="<?= base_url('auth/img/log.svg') ?>" class="image" alt="background" />
-      </div>
-      <div class="panel right-panel">
         <div class="content">
-          <h3>One of us ?</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
-            laboriosam ad deleniti.
-          </p>
-          <button class="btn transparent" id="sign-in-btn">Sign in</button>
+          <h2>SISTEM PENCATATAN BUKU C</h2>
+          <h4>DESA KALIERANG</h4>
         </div>
-        <img src="<?= base_url('auth/img/register.svg') ?>" class="image" alt="" />
+        <img src="<?= base_url('auth/img/log.svg') ?>" class="image" alt="background" />
       </div>
     </div>
   </div>

@@ -3,7 +3,7 @@
 
 <div class="section-header">
     <marquee behavior="" scrollamount="10" direction="left">
-        <h1>Selamat Datang Di Control Panel Letter C Desa Ampih, Kec.Buluspesantern Kab.Kebumen</h1>
+        <h1>Selamat Datang Di aplikasi Letter C Desa Kalierang, Kec. Bumiayu Kab.Brebes</h1>
     </marquee>
 </div>
 <div class="row justify-content-center">

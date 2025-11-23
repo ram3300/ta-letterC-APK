@@ -2,7 +2,7 @@
 <?= $this->section('content') ?>
 
 <div class="section-header">
-    <h4>Data Tanah Desa Ampih</h4>
+    <h4>Data Tanah Desa Kalierang</h4>
     <div class="success" data-success="<?= session()->getFlashdata('success') ?>"></div>
 </div>
 <div class="col-12 col-md-12 col-lg-12">

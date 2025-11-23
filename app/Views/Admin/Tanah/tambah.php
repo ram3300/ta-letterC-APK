@@ -112,6 +112,7 @@
                             </div>
                         </div>
                     </div>
+
                     <div class="form-group col-md-3">
                         <label for="almt">Alamat</label>
                         <input type="text" class="form-control" id="almt" name="luar_desa" disabled>

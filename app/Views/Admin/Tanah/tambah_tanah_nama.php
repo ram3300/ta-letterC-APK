@@ -12,7 +12,7 @@
                 <div class="form-row">
                     <div class="form-group col-md-3">
                         <label for="NAMANOP">Nama Pemilik</label>
-                        <input type="text" disabled value="<?= $nama ?>" class="form-control" id="NAMANOP">
+                        <input type="text" class="form-control" id="NAMANOP">
                         <input type="hidden" name="nama_nop" value="<?= $nama ?>">
                         <div class="invalid-feedback">
                             <?= $validat->getError('nama_nop') ?>
@@ -20,7 +20,7 @@
                     </div>
                     <div class="form-group col-md-3">
                         <label for="bin">Bin</label>
-                        <input type="text" disabled value="<?= $bin ?>" class="form-control" id="bin">
+                        <input type="text" class="form-control" id="bin">
                         <input type="hidden" name="bin" value="<?= $bin ?>">
                         <div class="invalid-feedback">
                             <?= $validat->getError('bin') ?>
@@ -28,7 +28,7 @@
                     </div>
                     <div class="form-group col-md-3">
                         <label for="nobuku">No Buku C</label>
-                        <input type="number" value="<?= $no_buku ?>" disabled class="form-control" id="nobuku">
+                        <input type="number" value="<?= $no_buku ?>"  class="form-control" id="nobuku">
                         <input type="hidden" name="no_buku_c" value="<?= $no_buku ?>">
                         <div class="invalid-feedback">
                             <?= $validat->getError('no_buku_c') ?>
@@ -67,18 +67,18 @@
                             <label>Kelas</label>
                             <select class="form-control selectric <?= ($validat->hasError('jenis_nop') ? 'is-invalid' : '') ?>" name="jenis_nop">
                                 <option value="<?= old('jenis_nop') ?>"><?= (old('jenis_nop') == null ? '- - + - -' : old('jenis_nop')) ?></option>
-                                <option value="DI">D I</option>
-                                <option value="DII">D II</option>
-                                <option value="DIII">D III</option>
-                                <option value="DIV">D IV</option>
-                                <option value="DV">D V</option>
-                                <option value="DVI">D VI</option>
-                                <option value="SI">S I</option>
-                                <option value="SII">S II</option>
-                                <option value="SIII">S III</option>
-                                <option value="SIV">S IV</option>
-                                <option value="SV">S V</option>
-                                <option value="SVI">S VI</option>
+                                <option value="DI">Kalierang</option>
+                                <option value="DII">Karang jati</option>
+                                <option value="DIII">Karang salam</option>
+                                <option value="DIV">pagenjahan</option>
+                                <option value="DV">Jojog 3</option>
+                                <option value="DVI">Dukuwaru</option>
+                                <option value="SI">Kutawangi</option>
+                                <option value="SII">kalisummur</option>
+                                <option value="SIII">dukuhturi</option>
+                                <option value="SIV">majapahit</option>
+                                <option value="SV">bumiayu</option>
+                                <option value="SVI">penggarutan</option>
                             </select>
                             <div class="invalid-feedback">
                                 <?= $validat->getError('jenis_nop') ?>
